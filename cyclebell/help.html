@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help · Cyclebell by Ludyem</title>
+  <meta name="description" content="How to use Cyclebell: Recurring Tasks for Jira. Make a schedule, set the rule, holidays and business days, what each copy gets, the run log, permissions and the admin settings." />
+  <!-- Unlisted until the Marketplace listing is submitted (REC-013): no index link, no sitemap entry, noindex. -->
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://ludyem.dev/cyclebell/help" />
+  <link rel="icon" type="image/png" href="/assets/icons/ludyem.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/ludyem-180.png" />
+  <link rel="stylesheet" href="/assets/ludyem.css" />
+  <style>
+    /* Cyclebell's brass, the dark-mode values (the site is dark). Kept apart from Atlassian's blue (brand rules). */
+    :root { --accent: #E3A93C; --accent-ink: #F0C672; --on-accent: #1A1306; }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <nav class="nav" aria-label="Main">
+      <span class="brand"><a class="home" href="/"><img src="/assets/ludyem-icon.svg" alt="" width="28" height="28" /><span class="word">Ludyem</span></a><a class="crumb" href="/cyclebell/help">/ <b>Cyclebell</b></a></span>
+      <div class="links">
+        <a class="opt" href="/cyclebell/help">Help</a>
+        <a class="opt" href="/cyclebell/privacy">Privacy</a>
+        <a class="sup" href="/cyclebell/support">Support</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="doc-main">
+    <div class="page-label">Help</div>
+    <h1>Using Cyclebell</h1>
+    <div class="doc-body">
+      <p class="updated">Last updated 21 December 2026 · Cyclebell: Recurring Tasks for Jira, for Jira Cloud.</p>
+      <p>Cyclebell copies a work item on a schedule. You set the rule once; each time it comes round, Cyclebell creates the copy, with its sub-tasks or a whole epic, as the person who owns the schedule. Inside Jira the app's pages are called <strong>Recurring work</strong>.</p>
+
+      <h2 id="start">Make your first schedule</h2>
+      <ol>
+        <li>Open the work item you want again and again. It is the template: each copy starts from it.</li>
+        <li>Choose <strong>Repeat this</strong>, in the work item's <strong>Recurs</strong> panel or in its ••• menu.</li>
+        <li>Give the schedule a name, pick how often it repeats, a time and a time zone.</li>
+        <li>Check <strong>The next 10 runs</strong>. Any date moved for a weekend or holiday says why.</li>
+        <li>Save. The copy appears at that time. The <strong>Recurring work</strong> page lists every schedule you can see.</li>
+      </ol>
+      <p>You can also start from the <strong>Recurring work</strong> page: <strong>Getting started</strong> has a <strong>Create a schedule here</strong> button that asks for the work item to copy.</p>
+
+      <h2 id="rules">Rules you can set</h2>
+      <ul>
+        <li><strong>Daily</strong>, <strong>Every business day</strong>, <strong>Weekly</strong> on the days you tick, <strong>Monthly</strong>, <strong>Quarterly</strong> and <strong>Yearly</strong>. Each can repeat every period, or every 2, 3, 4, 5, 6, 8, 10, 12, 26 or 52 (yearly up to every 10 years).</li>
+        <li>For monthly, quarterly and yearly: on a day of the month, the last day, the first, second, third or last business day, or the first to fourth or last Monday to Friday.</li>
+        <li>Quarterly runs in the first, second or third month of each quarter.</li>
+        <li>A start date, and an end: never, or on a date.</li>
+        <li>Day 31 in a shorter month runs on its last day. 29 February runs on the 28th in other years.</li>
+      </ul>
+
+      <h2 id="holidays">Weekends and holidays</h2>
+      <p>Pick a holiday calendar in <strong>Holidays</strong>, then choose what happens <strong>If a run lands on a weekend or holiday</strong>: run it anyway, skip it and note it in the run log, move it to the business day before, or move it to the next business day. Two runs moved onto the same day become one run.</p>
+      <p>Built-in calendars: <strong>Norway</strong>, <strong>United States</strong> (federal, with observed days) and <strong>England and Wales</strong>. Jira admins can add their own on the admin page's <strong>Holiday calendars</strong> tab: start from a built-in calendar or none, and add up to 60 days of your own, each once or every year, with an optional name. Saving a calendar updates every schedule that uses it.</p>
+
+      <h2 id="copies">What each copy gets</h2>
+      <ul>
+        <li>All fields of the template, with the schedule's owner as the reporter.</li>
+        <li>Sub-tasks, and the whole tree under an epic: up to three levels and 50 work items in one run.</li>
+        <li>Links (up to 20) and attachments (up to 10 files, 10 MB each and 25 MB in all), each when its box is ticked. Bigger files are left out, and the editor says how many.</li>
+        <li>The active or next sprint of the space's board, if you choose it.</li>
+        <li>A due date a set number of days after the run.</li>
+        <li>Dates in the summary and description: <code>{date}</code>, <code>{date:DD.MM.YYYY}</code>, <code>{year}</code>, <code>{month}</code>, <code>{week}</code>, <code>{quarter}</code> and <code>{weekday}</code>. "Payroll {month} {year}" becomes "Payroll January 2027".</li>
+      </ul>
+      <p><strong>Create each copy</strong> at the run time, or 1 to 30 days early: an early copy is dated as planned, so its due date and summary dates do not change.</p>
+
+      <h2 id="open">If the last copy is still open</h2>
+      <p>Choose one: create the copy anyway; skip this run and note it in the run log; or wait, and create it when the last copy is done. A waiting run is checked every 15 minutes.</p>
+
+      <h2 id="log">The run log, the calendar and failure emails</h2>
+      <ul>
+        <li><strong>Run log</strong>: each run's planned time, its result (created, created ahead, skipped, waiting or failed) and the work items it made, with the reason in plain words. The newest 100 runs of each schedule are kept.</li>
+        <li><strong>Calendar</strong>: the copies coming in the next 14 or 31 days and the last 7. A run that will fail because a required field is empty is flagged before it happens.</li>
+        <li><strong>Changes</strong>: who edited, paused or changed the owner of a schedule, and when (the newest 100).</li>
+        <li>If Jira is busy or does not answer, a run tries again for about an hour. When a run fails for good, Jira emails the owner and the people your admin added under <strong>When a run fails, email</strong>.</li>
+        <li>A run up to a day late (for example after an outage) is made once, the newest one; older missed runs are listed in the run log, never made in a burst.</li>
+        <li>Clock changes: a time that does not exist that day runs later by the gap, and a time that happens twice runs at the first. The run log notes both.</li>
+      </ul>
+
+      <h2 id="permissions">Who can do what</h2>
+      <ul>
+        <li>Anyone who can create work items in a space can schedule work there.</li>
+        <li>A schedule is changed, paused or run now by its owner and by Jira admins.</li>
+        <li>People see the schedules of the spaces they can browse; Jira admins see all.</li>
+        <li>Naming someone else as a schedule's owner needs the Modify Reporter permission in the space, or Jira admin, because copies are created as the owner.</li>
+        <li>Jira admins can limit scheduling to up to 20 groups on the admin page's <strong>Permissions</strong> tab. Schedules already made keep running.</li>
+        <li>If an owner is deactivated, their schedules stop and say so. A Jira admin can use <strong>Change owner for all</strong> to hand them to someone else.</li>
+      </ul>
+
+      <h2 id="licence">Licence, and uninstalling</h2>
+      <p>Schedules run only while your site's Cyclebell licence or trial is active. If you uninstall Cyclebell, its schedules, run logs and settings are removed with it (Atlassian can restore them for a short time); the work items it created stay in Jira.</p>
+
+      <hr />
+      <p>Something missing or unclear? <a href="/cyclebell/support">Support</a> · <a href="mailto:support@ludyem.dev">support@ludyem.dev</a></p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/ludyem-icon.svg" alt="" width="24" height="24" />Ludyem</a>
+      <nav aria-label="Footer">
+        <a href="/">All apps</a>
+        <a href="/cyclebell/help">Help</a>
+        <a href="/cyclebell/privacy">Privacy</a>
+        <a href="/cyclebell/support">Support</a>
+        <a href="mailto:support@ludyem.dev">support@ludyem.dev</a>
+      </nav>
+      <span class="copy">© 2026 Ludyem AS</span>
+    </div>
+  </footer>
+
+</body>
+</html>

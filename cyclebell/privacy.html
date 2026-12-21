@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy · Cyclebell by Ludyem</title>
+  <meta name="description" content="Privacy policy of Cyclebell: Recurring Tasks for Jira, by Ludyem AS. Its data stays in your Jira site's Atlassian storage. No servers of ours, no analytics, no tracking." />
+  <!-- Unlisted until the Marketplace listing is submitted (REC-013): no index link, no sitemap entry, noindex. -->
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://ludyem.dev/cyclebell/privacy" />
+  <link rel="icon" type="image/png" href="/assets/icons/ludyem.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/ludyem-180.png" />
+  <link rel="stylesheet" href="/assets/ludyem.css" />
+  <style>
+    /* Cyclebell's brass, the dark-mode values (the site is dark). Kept apart from Atlassian's blue (brand rules). */
+    :root { --accent: #E3A93C; --accent-ink: #F0C672; --on-accent: #1A1306; }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <nav class="nav" aria-label="Main">
+      <span class="brand"><a class="home" href="/"><img src="/assets/ludyem-icon.svg" alt="" width="28" height="28" /><span class="word">Ludyem</span></a><a class="crumb" href="/cyclebell/help">/ <b>Cyclebell</b></a></span>
+      <div class="links">
+        <a class="opt" href="/cyclebell/help">Help</a>
+        <a class="opt" href="/cyclebell/privacy">Privacy</a>
+        <a class="sup" href="/cyclebell/support">Support</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="doc-main">
+    <div class="page-label">Privacy Policy</div>
+    <h1>Your schedules stay in your Jira site.</h1>
+    <div class="doc-body">
+      <p class="updated">Last updated 21 December 2026 · Applies to <strong>Cyclebell: Recurring Tasks for Jira</strong> by Ludyem AS.</p>
+      <p>Cyclebell is an app for Jira Cloud by Ludyem AS (Oslo, Norway). It creates copies of a work item on a schedule you set. It is built on Atlassian Forge and runs inside Atlassian's cloud. Cyclebell is not made or endorsed by Atlassian.</p>
+
+      <h2>The short version</h2>
+      <ul>
+        <li>Everything Cyclebell keeps is stored in Atlassian's Forge storage for your Jira site. Ludyem runs no server for it and keeps no copy.</li>
+        <li>Cyclebell sends nothing outside Atlassian: no analytics, no tracking, no cookies, no third parties.</li>
+        <li>We never see your work items, your schedules or the people on your site. We see only what you send us when you write to support.</li>
+      </ul>
+
+      <h2>What Cyclebell keeps, and where</h2>
+      <p>All of this sits in Forge hosted storage for your site, which follows your site's data residency:</p>
+      <ul>
+        <li><strong>Schedules:</strong> the name, the rule, the owner's Atlassian account ID, the key and space of the work item it copies, the next run and the last result.</li>
+        <li><strong>The template:</strong> the copied work item's fields as they were when the schedule was saved (summary, description, labels, priority, the assignee's account ID, custom field values, sub-tasks, links, and the names and ids of attachments; never the files themselves).</li>
+        <li><strong>The run log</strong> (the newest 100 runs of each schedule: planned time, result and the keys created, and the account ID of anyone who pressed Run now) and the <strong>Changes</strong> tab (the newest 100 edits, with account IDs).</li>
+        <li><strong>Settings:</strong> the groups allowed to schedule (by id and name) and the account IDs of the people who get the failure email.</li>
+        <li><strong>Holiday calendars</strong> your Jira admins add.</li>
+      </ul>
+      <p>Each work item Cyclebell creates carries a small hidden entity property (the run, the step and the schedule id), so a run cut off half way never creates the same item twice. It is part of your Jira data and stays with the work item.</p>
+
+      <h2>What Cyclebell reads from Jira</h2>
+      <p>Cyclebell asks Jira only for what a schedule needs: the work item it copies and its fields, the create screen's required fields, names and avatars for the owner picker, people's permissions and groups (to decide who may schedule), and your board's active or next sprint. A run creates the copies as the schedule's owner, so Jira's own permissions apply and the owner is the reporter. The scopes it asks for, and why, are on its Marketplace listing.</p>
+
+      <h2>Emails</h2>
+      <p>When a run fails, Cyclebell asks Jira to send its own notification about the schedule's work item to the owner and the people your admins chose. Jira sends it; nothing goes through us.</p>
+
+      <h2>Logs</h2>
+      <p>Forge keeps the app's logs for us, inside Atlassian. Cyclebell writes no personal data to them: schedule ids, counts and Jira's error text, with no account IDs, email addresses or field values.</p>
+
+      <h2>No analytics</h2>
+      <p>Cyclebell sends no usage counts or analytics. The screens are drawn by Jira itself, with no cookies or trackers of ours. If a later version adds anonymous usage counts, this page will say so first.</p>
+
+      <h2>Buying and the licence</h2>
+      <p>Atlassian sells Cyclebell through the Atlassian Marketplace and handles billing. We never see your payment details. Atlassian gives Marketplace partners licence and sales records for the sites that install their apps; we use them only to support you and to understand how the app sells. See <a href="https://www.atlassian.com/legal/privacy-policy" target="_blank" rel="noopener">Atlassian's privacy policy</a>.</p>
+
+      <h2>When you uninstall</h2>
+      <p>Cyclebell keeps nothing outside Forge storage, so uninstalling it removes its data with the installation. Atlassian keeps uninstalled apps' storage for 28 days so it can be restored, then deletes it. The work items Cyclebell created are yours and stay in Jira.</p>
+
+      <h2>Our role</h2>
+      <p>Ludyem does not receive, store or have access to the data Cyclebell keeps; Atlassian hosts it under your agreement with Atlassian. So we offer no separate data processing addendum. If that ever changes, for example a feature that sends data outside Atlassian, this page will say so before that version ships, and we will offer one.</p>
+
+      <h2>Writing to us</h2>
+      <p>When you email support, we receive what you send and your email address, and use them only to answer and to fix Cyclebell. Tell us if you want those emails deleted.</p>
+      <p><strong>Contact:</strong> <a href="mailto:support@ludyem.dev">support@ludyem.dev</a>. You can write to us about your rights under the GDPR or U.S. state privacy laws; since we hold none of your site's data, we will usually have nothing to show or delete except the emails you sent us.</p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/ludyem-icon.svg" alt="" width="24" height="24" />Ludyem</a>
+      <nav aria-label="Footer">
+        <a href="/">All apps</a>
+        <a href="/cyclebell/help">Help</a>
+        <a href="/cyclebell/privacy">Privacy</a>
+        <a href="/cyclebell/support">Support</a>
+        <a href="mailto:support@ludyem.dev">support@ludyem.dev</a>
+      </nav>
+      <span class="copy">© 2026 Ludyem AS</span>
+    </div>
+  </footer>
+
+</body>
+</html>
