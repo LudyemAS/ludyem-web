@@ -12,6 +12,7 @@ framework: plain HTML, one shared stylesheet, deployed straight from `main`.
 | `ludyem.dev/storeglance` | `storeglance/` | StoreGlance, plus its free check, guides and press kit |
 | `ludyem.dev/never-stall` | `never-stall/` | Never Stall, in the app's own skin (`never-stall/assets/never-stall.css`) |
 | `ludyem.dev/lungday/privacy` · `/support` | `lungday/` | Lungday's legal pages, ahead of its release |
+| `ludyem.dev/curl/privacy` · `/support`, `ludyem.dev/relay/privacy` · `/support` | `curl/`, `relay/` | Legal and help for the two games, ahead of their release |
 | `ludyem.dev/runway/*` | `runway/` | Redirect stubs to runwayfire.com. Leave them: old links still arrive |
 | `ludyem.dev/<app>/privacy` · `/support` · `/terms` | per app | Legal and help; App Store Connect points here |
 
